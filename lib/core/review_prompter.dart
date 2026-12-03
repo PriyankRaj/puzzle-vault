@@ -14,7 +14,7 @@ class ReviewPrompter {
   static const _asksKey = 'review_asks_v1';
   static const _lastAskKey = 'review_last_ask_ms_v1';
 
-  static const firstAskAt = 5;
+  static const firstAskAt = 2;
   static const maxAsks = 3;
   static const minGap = Duration(days: 90);
 
